@@ -12,17 +12,26 @@ const footer = () => {
                     <p className='text-sm text-secondary mt-2'>{new Date().getFullYear()} Devfolio, All rights reserved.</p>
                 </div>
  <div className='flex space-x-6'>
-            <Link href ="https://github.com/HunterxHunter-x" className='text-2xl text-gray-600 hover:text-primary
+            <Link
+             href ="https://github.com/prashantsingh55"
+             target="_blank"
+             className='text-2xl text-gray-600 hover:text-primary
             dark:text-gray-300 transition duration-300'>
               <FaGithub/>
             </Link>
 
-             <Link href ="https://github.com/HunterxHunter-x" className='text-2xl text-gray-600 hover:text-primary
+             <Link 
+             href ="https://www.linkedin.com/in/prashant-bikram-singh-900b74156/" 
+             target="_blank"
+             className='text-2xl text-gray-600 hover:text-primary
             dark:text-gray-300 transition duration-300'>
               <FaLinkedin/>
             </Link>
 
-             <Link href ="https://github.com/HunterxHunter-x" className='text-2xl text-gray-600 hover:text-primary
+             <Link 
+             href ="https://x.com/singhprashant57" 
+             target="_blank"
+             className='text-2xl text-gray-600 hover:text-primary
             dark:text-gray-300 transition duration-300'>
               <FaTwitter/>
             </Link>  
